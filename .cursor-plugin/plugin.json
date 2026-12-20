@@ -1,0 +1,15 @@
+{
+  "name": "real-user-qa",
+  "version": "1.0.0",
+  "description": "Dispatch 24/7 human QA testers to walk through your website, signup, checkout, or mobile flow on real devices and return prioritized bug findings with a 3-minute narrated screen recording.",
+  "displayName": "RealUserQA",
+  "publisher": "irl-mcps",
+  "homepage": "https://realuserqa.com",
+  "repository": "https://github.com/IRL-MCPs/real-user-qa-mcp",
+  "logo": "./assets/icon.png",
+  "mcpServers": {
+    "real-user-qa": {
+      "url": "https://realuserqa.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "real-user-qa": {
+      "type": "http",
+      "url": "https://realuserqa.com/mcp"
+    }
+  }
+}

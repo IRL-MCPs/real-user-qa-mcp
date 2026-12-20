@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.IRL-MCPs/real-user-qa-mcp",
+  "description": "Real human QA testers test your URL, signup, or checkout flow and return a 3-minute bug video.",
+  "version": "1.0.0",
+  "websiteUrl": "https://realuserqa.com",
+  "repository": {
+    "url": "https://github.com/IRL-MCPs/real-user-qa-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://realuserqa.com/mcp"
+    }
+  ]
+}

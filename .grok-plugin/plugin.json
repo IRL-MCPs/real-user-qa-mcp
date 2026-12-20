@@ -1,0 +1,11 @@
+{
+  "name": "real-user-qa",
+  "version": "1.0.0",
+  "description": "Dispatch 24/7 human QA testers to walk through your website, signup, checkout, or mobile flow on real devices and return prioritized bug findings with a 3-minute narrated screen recording.",
+  "author": {
+    "name": "IRL-MCPs"
+  },
+  "homepage": "https://realuserqa.com",
+  "license": "MIT",
+  "mcpServers": "./.mcp.json"
+}
